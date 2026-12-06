@@ -4,30 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>To Do List App</title>
-    <link rel="stylesheet" href="style.css"
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-   <div class="constainer">
-    <div class="stats-container">
-        <div class="detail">
-            <h1>To Do List App</h1>
-            <p>List your day</p>
-            <div id="progressBar">
-                <div id="progress"></div>
+    <div class="container">
+        <div class="stats-container">
+            <div class="detail">
+                <h1>To Do List App🍓</h1>
+                <p>Let's do our best today >ᴗ<</p>
+                <div id="progressBar">
+                    <div id="progress"></div>
+                </div>
+            </div>
+            <div class="stats-numbers">
+                <p id="numbers">0 / 0</p>
             </div>
         </div>
-        <div class="stats-numbers"> 
-            <p id="numbers">2 / 3</p>
-        </div>
+
+        <form id="task-form">
+            <input type="text" id="task-input" placeholder="Write Your Task" required>
+            <button type="submit">+</button>
+        </form>
+
+        <ul class="task-list"></ul>
     </div>
-
-    <form action="">
-        <input type="text" id="taskInput" placeholder="Write Your Task">
-        <button id="newTask" type="submit">+</button>
-    </form>
-
-    <ul class="task-list"></ul>
-   </div>
-    <script src="./app.js"></script>
+    <script src="app.js" defer></script>
 </body>
 </html>
